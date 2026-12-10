@@ -222,8 +222,9 @@ void DJson::skipWhitespace(const std::string& str, int& index) {
 std::string DJson::parseString(const std::string& jsonString, int& index) {
     std::string result;
     ++index; // skip opening '"'
+    char c = ' ';
     while (index < static_cast<int>(jsonString.size())) {
-        const char c = jsonString[index];
+        c = jsonString[index];
         if (c == '"') {
             ++index;
             return result;

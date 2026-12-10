@@ -13,7 +13,8 @@ int main() {
     "numbers": [10, 20, 30],
     "settings": {
         "fontSize": 14,
-        "theme": "dark"
+        "theme": "dark
+        "
     }
 }
     )";
